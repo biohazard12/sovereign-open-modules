@@ -1,6 +1,6 @@
 # Sovereign Open Modules
 
-Sovereign Labs' first-party modules, open source and free for anyone to use.
+FoxThrone Labs' first-party modules, open source and free for anyone to use.
 
 These are the same modules that ship inside the [Sovereign](https://github.com/biohazard12) app. The app itself is closed source — the modules are not. A module is just scripts; publishing them gives away nothing about the app, and we'd rather you could read exactly what runs on your phone at boot.
 
